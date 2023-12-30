@@ -3,7 +3,7 @@ import { getAuth } from 'firebase/auth'
 import { getFirestore } from 'firebase/firestore'
 
 const firebaseConfig = {
-  apiKey: process.env.KEY,
+  apiKey: "REDACTED_FIREBASE_API_KEY",
   authDomain: 'testing-projects-373f0.firebaseapp.com',
   projectId: 'testing-projects-373f0',
   storageBucket: 'testing-projects-373f0.appspot.com',
